@@ -1,0 +1,43 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="winAPI Practice/winAPI Practice.vcxproj" Id="8c8344da-2acb-4950-95c1-ae2ebe4a86f5" />
+  <Project Path="Windows Project/Windows Project.vcxproj" Id="1b95666d-d032-493f-a4eb-c0a934a05cfc" />
+  <Project Path="실습 2-10/실습 2-10.vcxproj" Id="77430fda-285f-41f8-9d51-dc67546611ff" />
+  <Project Path="실습 2-11/실습 2-11.vcxproj" Id="dd5835ab-013d-4f15-aa63-67168d59d6a6" />
+  <Project Path="실습 2-12/실습 2-12.vcxproj" Id="cfccaadf-136e-4741-932d-9c6e8f437094" />
+  <Project Path="실습 2-13/실습 2-13.vcxproj" Id="e6ff1f69-7dc2-448e-a0d2-b67e55a722c1" />
+  <Project Path="실습 2-2/실습 2-2.vcxproj" Id="92f738be-084c-426f-b0b0-40cf2d1649bd" />
+  <Project Path="실습 2-3/실습 2-3.vcxproj" Id="2605ca70-f10e-40dc-bbc6-042d625fb737" />
+  <Project Path="실습 2-4-2/실습 2-4-2.vcxproj" Id="9018056d-0f6d-4c2e-94d0-c5f506be7062" />
+  <Project Path="실습 2-4/실습 2-4.vcxproj" Id="1eef8ff3-35df-4ea4-b4e2-4ad1420b6027" />
+  <Project Path="실습 2-5/실습 2-5.vcxproj" Id="5c3376b8-f545-44be-adb1-9503a2adea6f" />
+  <Project Path="실습 2-6/실습 2-6.vcxproj" Id="494e383a-8239-45b6-be8b-f98e26b588ff" />
+  <Project Path="실습 2-7/실습 2-7.vcxproj" Id="bd7af15a-f235-47bf-aa1c-a071d46df8b1" />
+  <Project Path="실습 2-9/실습 2-9.vcxproj" Id="27f89c5f-63b3-46ce-b782-bed2792a9838" />
+  <Project Path="실습 2/실습 2.vcxproj" Id="3016cad8-20c8-46e3-b9a7-0b7e47a90a86" />
+  <Project Path="실습 3-1/실습 3-1.vcxproj" Id="3bb22d2a-21a9-49c0-add9-8307603160a7" />
+  <Project Path="실습 3-2/실습 3-2.vcxproj" Id="e0a209b0-3c34-45eb-ae93-b674c3ecd654" />
+  <Project Path="실습 3-3/실습 3-3.vcxproj" Id="be5730de-635b-42f7-9722-3b4a8c6c41e0" />
+  <Project Path="실습 3-4/실습 3-4.vcxproj" Id="29bb25af-e57b-45e5-b7ef-08dba4af6f1f" />
+  <Project Path="실습 4-1/실습 4-1.vcxproj" Id="664eb867-3d6d-42e9-8782-3029b88db044" />
+  <Project Path="실습 4-2/실습 4-2.vcxproj" Id="f310be15-8adf-40ca-8069-279147bf82d6" />
+  <Project Path="실습 4-3/실습 4-3.vcxproj" Id="0566fcc8-b224-4bff-a2e3-8c8595c015d1" />
+  <Project Path="실습 4-4/실습 4-4.vcxproj" Id="d75b1386-1eaa-491e-ae51-2c7bbd9d3e24" />
+  <Project Path="실습 5-1/실습 5-1.vcxproj" Id="c07f709d-200b-46ee-a791-923207b8263d" />
+  <Project Path="실습 5-2/실습 5-2.vcxproj" Id="258c46c4-1303-4112-be55-cde96f62e763" />
+  <Project Path="실습 5-3/실습 5-3.vcxproj" Id="ba1e1fc8-e1e1-431e-b28a-51a667c0fb8b" />
+  <Project Path="실습 5-4/실습 5-4.vcxproj" Id="b4750684-e225-4760-a463-c63225bf459b" />
+  <Project Path="실습 5-5/실습 5-5.vcxproj" Id="ec1b62ab-2acd-449d-bfa0-0d736fb26ce0" />
+  <Project Path="실습 5-6/실습 5-6.vcxproj" Id="0b0c9408-7df8-4992-b3d2-3305b716a15b" />
+  <Project Path="실습 5-7/실습 5-7.vcxproj" Id="de3a56d5-4196-4ec1-99b0-53072ef4000e" />
+  <Project Path="실습 5-8/실습 5-8.vcxproj" Id="ded32ec8-7378-4a3e-8349-219e7252bcb9" />
+  <Project Path="실습 6-1/실습 6-1.vcxproj" Id="4369a97d-5ce4-49d9-9458-c4fd4ece967a" />
+  <Project Path="실습 6-2/실습 6-2.vcxproj" Id="917b7090-8c9e-4ec4-b83f-07f55d43f084" />
+  <Project Path="실습 6-3/실습 6-3.vcxproj" Id="2bd718d1-0b0f-4516-8a42-9f50b45c5438" />
+  <Project Path="실습 6-4/실습 6-4.vcxproj" Id="4cd2ee47-6a97-4129-af0d-01d2437192b5" />
+  <Project Path="실습 7-1/실습 7-1.vcxproj" Id="641d50a4-6899-4076-a0c8-3e9192a14911" />
+  <Project Path="실습 8/실습 8.vcxproj" Id="691291b3-2162-4764-a15a-020b30f7b0b8" />
+</Solution>
